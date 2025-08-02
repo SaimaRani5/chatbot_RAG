@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-together
+chromadb
+unstructured[md]
+python-docx
+pypdf
+python-dotenv
+pdfplumber
+pandas
+tqdm
